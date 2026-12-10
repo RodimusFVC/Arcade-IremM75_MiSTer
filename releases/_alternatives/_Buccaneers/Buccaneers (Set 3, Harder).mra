@@ -1,0 +1,87 @@
+<misterromdescription>
+    <name>Buccaneers (Set 3, Harder)</name>
+    <region>World</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Buccaneers</series>
+    <year>1989</year>
+    <manufacturer>Duintronic</manufacturer>
+    <category>Maze</category>
+
+    <setname>buccanrsb</setname>
+    <parent>buccanrs</parent>
+    <mameversion>0289</mameversion>
+    <rbf>IremM75</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>horizontal</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>2</num_buttons>
+    <buttons names="Fire,Button 2,-,-,Coin,Start 1P,Start 2P,Pause,-,-,-" default="A,B,Select,Start,R,L"/>
+
+    <switches default="FF,FF,7F">
+        <dip name="Service Mode" bits="0" ids="Off,On" values="1,0"/>
+        <dip name="Coin A" bits="8,11" ids="4C/1C,3C/1C,5C/2C,2C/1C,3C/2C,4C/3C,1C/1C,3C/5C,1C/2C,1C/3C,1C/4C,1C/5C" values="4,7,0,10,6,3,15,5,14,13,12,11"/>
+        <dip name="Coin B" bits="12,15" ids="4C/1C,3C/1C,5C/2C,2C/1C,3C/2C,4C/3C,1C/1C,3C/5C,1C/2C,1C/3C,1C/4C,1C/5C" values="4,7,0,10,6,3,15,5,14,13,12,11"/>
+        <dip name="Flip Screen" bits="16" ids="Off,On" values="1,0"/>
+        <dip name="Lives" bits="17,18" ids="2,3,4,5" values="3,2,1,0"/>
+        <dip name="Difficulty" bits="19,20" ids="Hard,Medium,Normal,Invincibility (time still decrease)" values="2,1,3,0"/>
+        <dip name="Cabinet" bits="21" ids="Upright,Cocktail" values="1,0"/>
+        <dip name="Demo Sounds" bits="22" ids="Off,On"/>
+        <dip name="Allow Continue" bits="23" ids="No,Yes" values="1,0"/>
+    </switches>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            03 00 00 00 FF FF FF FF 7F FF 00 80 80 01 02 80
+            00 00 00 00 11 00 14 13 04 03 02 01 00 06 00 05
+            0C 0B 0A 09 12 0E 00 0D 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="buccanrsb.zip|buccanrs.zip">
+        <part crc="dcad3a8b" name="rr_du.u58"/>
+        <part crc="eb65f8c3" name="bc-001_k-0161.u128"/>
+        <part crc="87303ba8" name="bc-012_k-163.u25"/>
+        <part repeat="0x18000">00</part>
+        <part crc="36ee1dac" name="bc-002_k-0161.u74"/>
+        <part repeat="0x30000">00</part>
+        <part crc="95e3c517" name="bc-003_k-0161.u212"/>
+        <part crc="fe2377ab" name="bc-004_k-0161.u189"/>
+        <part crc="16dc435f" name="bc-005_k-0161.u113" offset="0x0" length="0x10000"/>
+        <part crc="4fe3bf97" name="bc-006_k-161.u80"/>
+        <part crc="16dc435f" name="bc-005_k-0161.u113" offset="0x10000" length="0x10000"/>
+        <part repeat="0x10000">00</part>
+        <part crc="078aef7f" name="bc-008_k-161.u52" offset="0x0" length="0x10000"/>
+        <part crc="f650fa90" name="bc-007_k-161.u70"/>
+        <part crc="078aef7f" name="bc-008_k-161.u52" offset="0x10000" length="0x10000"/>
+        <part repeat="0x10000">00</part>
+        <part crc="2d383ff8" name="bc-010_k-163.u27"/>
+        <part crc="0c6188fb" name="bc-009_k-163.u49"/>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            03 DC 74 00 00 FF 00 02 00 02 00 01 11 11 00 00
+            00 00 E3 73 00 46 20 4F
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="70"></nvram>
+
+    <remark>Buccaneers (Set 3, Harder) (Duintronic)</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

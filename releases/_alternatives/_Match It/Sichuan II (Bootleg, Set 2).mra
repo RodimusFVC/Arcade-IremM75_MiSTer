@@ -1,0 +1,96 @@
+<misterromdescription>
+    <name>Sichuan II (Bootleg, Set 2)</name>
+    <region>World</region>
+    <homebrew>no</homebrew>
+    <bootleg>yes</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Match It</series>
+    <year>1989</year>
+    <manufacturer>bootleg</manufacturer>
+    <category>Maze</category>
+
+    <setname>sichuan2a</setname>
+    <parent>matchit</parent>
+    <mameversion>0289</mameversion>
+    <rbf>IremM75</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>horizontal</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>3</num_buttons>
+    <buttons names="Fire,Button 2,Button 3,-,Coin,Start 1P,Start 2P,Pause,-,-,-" default="A,B,X,Select,Start,R,L"/>
+
+    <switches default="FF,F9">
+        <dip name="Timer" bits="0,1" ids="Easy,Normal,Hard,Hardest" values="3,2,1,0"/>
+        <dip name="Difficulty" bits="2,3" ids="Easy,Normal,Hard,Hardest" values="3,2,1,0"/>
+        <dip name="Coin A" bits="4,5" ids="5C/1C,3C/1C,2C/1C,1C/1C"/>
+        <dip name="Coin B" bits="6,7" ids="1C/2C,1C/3C,1C/5C,1C/6C" values="3,2,1,0"/>
+        <dip name="Flip Screen" bits="8" ids="Off,On" values="1,0"/>
+        <dip name="Demo Sounds" bits="9" ids="Off,On" values="1,0"/>
+        <dip name="Coin Chute" bits="10" ids="Common,Separate" values="1,0"/>
+        <dip name="Nude Pictures" bits="11" ids="Off,On"/>
+        <dip name="Women Select" bits="12" ids="No,Yes"/>
+        <dip name="Stop Mode (Cheat)" bits="13" ids="Off,On" values="1,0"/>
+        <dip name="Play Mode" bits="14" ids="1 Player,2 Player"/>
+        <dip name="Service Mode" bits="15" ids="Off,On" values="1,0"/>
+    </switches>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            06 00 00 00 FF FF FF FF F9 FF 80 80 80 00 01 80
+            01 02 03 04 05 06 07 00 09 0A 0B 0C 0D 0E 0F 00
+            11 12 13 14 16 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="sichuan2a.zip|matchit.zip">
+        <part crc="f8ac05ef" name="ic06.a6"/>
+        <part crc="0350f6e2" name="ic07.03"/>
+        <part crc="51b0a26c" name="ic01.01"/>
+        <part repeat="0x10000">00</part>
+        <part crc="92f0093d" name="ic02.02"/>
+        <part crc="116a049c" name="ic03.03"/>
+        <part crc="6840692b" name="ic04.04"/>
+        <part crc="92ffe22a" name="ic05.05"/>
+        <part crc="1c0e221c" name="ic08.04"/>
+        <part crc="8a7d8284" name="ic09.05"/>
+        <part crc="48e1d043" name="ic12.08"/>
+        <part crc="3feff3f2" name="ic13.09"/>
+        <part crc="b76a517d" name="ic14.10"/>
+        <part crc="8ff5ee7a" name="ic15.11"/>
+        <part crc="64e5d837" name="ic16.12"/>
+        <part crc="02c1b2c4" name="ic17.13"/>
+        <part crc="f5a8370e" name="ic18.14"/>
+        <part crc="7a9b7671" name="ic19.15"/>
+        <part crc="7fb396ad" name="ic20.16"/>
+        <part crc="fb83c652" name="ic21.17"/>
+        <part crc="d8b689e9" name="ic22.18"/>
+        <part crc="e6611947" name="ic23.19"/>
+        <part crc="473b349a" name="ic10.06"/>
+        <part crc="d9a60285" name="ic11.07"/>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            01 C4 A0 00 00 FF 00 02 00 02 00 01 11 11 00 00
+            00 00 FC AE 00 52 50 01
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="82"></nvram>
+
+    <remark>Sichuan II (Bootleg, Set 2)</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

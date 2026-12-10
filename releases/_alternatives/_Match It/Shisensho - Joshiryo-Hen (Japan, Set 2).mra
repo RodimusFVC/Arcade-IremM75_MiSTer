@@ -1,0 +1,79 @@
+<misterromdescription>
+    <name>Shisensho - Joshiryo-Hen (Japan, Set 2)</name>
+    <region>Japan</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Match It</series>
+    <year>1989</year>
+    <manufacturer>Tamtex</manufacturer>
+    <category>Maze</category>
+
+    <setname>shisena</setname>
+    <parent>matchit</parent>
+    <mameversion>0289</mameversion>
+    <rbf>IremM75</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>horizontal</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>3</num_buttons>
+    <buttons names="Fire,Button 2,Button 3,-,Coin,Start 1P,Start 2P,Pause,-,-,-" default="A,B,X,Select,Start,R,L"/>
+
+    <switches default="FF,F9">
+        <dip name="Timer" bits="0,1" ids="Easy,Normal,Hard,Hardest" values="3,2,1,0"/>
+        <dip name="Difficulty" bits="2,3" ids="Easy,Normal,Hard,Hardest" values="3,2,1,0"/>
+        <dip name="Coin A" bits="4,5" ids="5C/1C,3C/1C,2C/1C,1C/1C"/>
+        <dip name="Coin B" bits="6,7" ids="1C/2C,1C/3C,1C/5C,1C/6C" values="3,2,1,0"/>
+        <dip name="Flip Screen" bits="8" ids="Off,On" values="1,0"/>
+        <dip name="Demo Sounds" bits="9" ids="Off,On" values="1,0"/>
+        <dip name="Coin Chute" bits="10" ids="Common,Separate" values="1,0"/>
+        <dip name="Nude Pictures" bits="11" ids="Off,On"/>
+        <dip name="Women Select" bits="12" ids="No,Yes"/>
+        <dip name="Stop Mode (Cheat)" bits="13" ids="Off,On" values="1,0"/>
+        <dip name="Play Mode" bits="14" ids="1 Player,2 Player"/>
+        <dip name="Service Mode" bits="15" ids="Off,On" values="1,0"/>
+    </switches>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            06 00 00 00 FF FF FF FF F9 FF 80 80 80 00 01 80
+            01 02 03 04 05 06 07 00 09 0A 0B 0C 0D 0E 0F 00
+            11 12 13 14 16 00 00 00 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="shisena.zip|matchit.zip">
+        <part crc="de2ecf05" name="sis_a-27-a.ic27"/>
+        <part crc="51b0a26c" name="sis_a-22-.ic22"/>
+        <part repeat="0x10000">00</part>
+        <part crc="80448f72" name="sd.ic14"/>
+        <part crc="e19276a9" name="c2l.ic51"/>
+        <part crc="e1dc099e" name="c2h.ic50"/>
+        <part crc="10fde9fb" name="c0l.ic53"/>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            01 C4 A0 00 00 FF 00 02 00 02 00 01 11 11 00 00
+            00 00 FC AE 00 52 50 01
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="82"></nvram>
+
+    <remark>Shisensho - Joshiryo-Hen (Japan, Set 2) (Tamtex)</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

@@ -1,0 +1,82 @@
+<misterromdescription>
+    <name>Bowmen</name>
+    <region>World</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Bowmen</series>
+    <year>1994</year>
+    <manufacturer>Ten-Level</manufacturer>
+    <category>Maze</category>
+
+    <setname>bowmen</setname>
+    <parent>bowmen</parent>
+    <mameversion>0289</mameversion>
+    <rbf>IremM75</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>horizontal</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>3</num_buttons>
+    <buttons names="Fire,Button 2,Button 3,-,Coin,Start 1P,Start 2P,Pause,-,-,-" default="A,B,X,Select,Start,R,L"/>
+
+    <switches default="FF,FF,FF">
+        <dip name="Service Mode" bits="0" ids="Off,On" values="1,0"/>
+        <dip name="Screen Orientation" bits="8" ids="Normal Screen,Inverted Screen" values="1,0"/>
+        <dip name="Players" bits="9" ids="Two Players,One Player" values="1,0"/>
+        <dip name="Time for Round" bits="10,11" ids="Free Time per Round,30 Seconds per Round,50 Seconds per Round,60 Seconds per Round"/>
+        <dip name="Difficulty" bits="12,13" ids="Very Hard,Hard,Very Easy,Normal"/>
+        <dip name="Demo Sounds" bits="14" ids="Yes,No" values="1,0"/>
+        <dip name="Test Type" bits="15" ids="Easy Test,Advanced Test" values="1,0"/>
+        <dip name="Coin A" bits="16,19" ids="5C/2C,5C/1C,4C/5C,4C/3C,4C/1C,3C/5C,3C/2C,3C/1C,2C/5C,2C/3C,2C/1C,1C/5C,1C/4C,1C/3C,1C/2C,1C/1C"/>
+        <dip name="Coin B" bits="20,23" ids="5C/2C,5C/1C,4C/5C,4C/3C,4C/1C,3C/5C,3C/2C,3C/1C,2C/5C,2C/3C,2C/1C,1C/5C,1C/4C,1C/3C,1C/2C,1C/1C"/>
+    </switches>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            05 00 00 00 FF FF FF FF FF FF 00 80 80 01 02 80
+            00 00 00 00 11 00 14 13 04 03 02 01 00 06 07 05
+            0C 0B 0A 09 12 0E 0F 0D 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="bowmen.zip">
+        <part crc="e8dcabb6" name="4_27256.bin"/>
+        <part crc="477a5756" name="2_27c512.bin"/>
+        <part crc="9c8af1eb" name="3_27c512.bin"/>
+        <part repeat="0x18000">00</part>
+        <part crc="456c478b" name="1_27c512.bin"/>
+        <part repeat="0x30000">00</part>
+        <part crc="782b0b7f" name="8_27c512.bin"/>
+        <part crc="449720ea" name="7_27c512.bin"/>
+        <part crc="8cf4e040" name="10_27c512.bin"/>
+        <part crc="3c06fdf7" name="9_27c512.bin"/>
+        <part repeat="0x60000">00</part>
+        <part crc="5bac2567" name="5_27c040.bin"/>
+        <part crc="35b3b7bc" name="6_27c4001.bin"/>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            00 DB A8 00 00 FF 00 02 00 02 00 01 11 11 00 00
+            00 00 E2 A4 00 9F 4A 09
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="159"></nvram>
+
+    <remark>Bowmen (Ten-Level)</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

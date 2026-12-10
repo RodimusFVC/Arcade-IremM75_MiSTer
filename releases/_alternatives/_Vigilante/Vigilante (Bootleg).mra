@@ -1,0 +1,92 @@
+<misterromdescription>
+    <name>Vigilante (Bootleg)</name>
+    <region>World</region>
+    <homebrew>no</homebrew>
+    <bootleg>yes</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Vigilante</series>
+    <year>1988</year>
+    <manufacturer>bootleg</manufacturer>
+    <category>Maze</category>
+
+    <setname>vigilantbl</setname>
+    <parent>vigilant</parent>
+    <mameversion>0289</mameversion>
+    <rbf>IremM75</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>horizontal</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>2</num_buttons>
+    <buttons names="Fire,Button 2,-,-,Coin,Start 1P,Start 2P,Pause,-,-,-" default="A,B,Select,Start,R,L"/>
+
+    <switches default="FF,FD">
+        <dip name="Lives" bits="0,1" ids="2,3,4,5" values="2,3,1,0"/>
+        <dip name="Difficulty" bits="2" ids="Normal,Hard" values="1,0"/>
+        <dip name="Decrease of Energy" bits="3" ids="Slow,Fast" values="1,0"/>
+        <dip name="Coin A" bits="4,5" ids="5C/1C,3C/1C,2C/1C,1C/1C"/>
+        <dip name="Coin B" bits="6,7" ids="1C/2C,1C/3C,1C/5C,1C/6C" values="3,2,1,0"/>
+        <dip name="Flip Screen" bits="8" ids="Off,On" values="1,0"/>
+        <dip name="Cabinet" bits="9" ids="Upright,Cocktail"/>
+        <dip name="Coin Mode" bits="10" ids="Mode 1,Mode 2" values="1,0"/>
+        <dip name="Demo Sounds" bits="11" ids="Off,On"/>
+        <dip name="Allow Continue" bits="12" ids="No,Yes"/>
+        <dip name="Stop Mode (Cheat)" bits="13" ids="Off,On" values="1,0"/>
+        <dip name="Invulnerability (Cheat)" bits="14" ids="Off,On" values="1,0"/>
+        <dip name="Unknown" bits="15" ids="Off,On" values="1,0"/>
+    </switches>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            01 00 00 00 FF FF FF FF FD FF 80 80 80 00 01 80
+            13 14 16 11 00 00 00 00 04 03 02 01 00 06 00 05
+            0C 0B 0A 09 12 0E 00 0D 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="vigilantbl.zip|vigilant.zip">
+        <part crc="9dcca081" name="g07_c03.bin"/>
+        <part crc="10582b2d" name="g05_c02.bin"/>
+        <part crc="e0159105" name="j07_c04.bin"/>
+        <part repeat="0x18000">00</part>
+        <part crc="9b85101d" name="d04_c01.bin"/>
+        <part repeat="0x30000">00</part>
+        <part crc="01579d20" name="f05_c08.bin"/>
+        <part crc="4f5872f0" name="h05_c09.bin"/>
+        <part crc="10af8eb2" name="n07_c12.bin"/>
+        <part crc="9576f304" name="k07_c10.bin"/>
+        <part crc="b1d9d4dc" name="o07_c13.bin"/>
+        <part crc="4598be4a" name="l07_c11.bin"/>
+        <part crc="f5425e42" name="t07_c16.bin"/>
+        <part crc="cb50a17c" name="p07_c14.bin"/>
+        <part crc="959ba3c7" name="v07_c17.bin"/>
+        <part crc="7f2e91c5" name="s07_c15.bin"/>
+        <part crc="81b1ee5c" name="d01_c05.bin"/>
+        <part crc="d0d33673" name="e01_c06.bin"/>
+        <part crc="aae81695" name="f01_c07.bin"/>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            00 DB A8 00 00 FF 00 02 00 02 00 01 11 11 00 00
+            00 00 E0 48 00 3F 00 48
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="63"></nvram>
+
+    <remark>Vigilante (Bootleg)</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>

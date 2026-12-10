@@ -1,0 +1,91 @@
+<misterromdescription>
+    <name>Vigilante (Japan, Rev D)</name>
+    <region>Japan</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>Vigilante</series>
+    <year>1988</year>
+    <manufacturer>Irem</manufacturer>
+    <category>Maze</category>
+
+    <setname>vigilantd</setname>
+    <parent>vigilant</parent>
+    <mameversion>0289</mameversion>
+    <rbf>IremM75</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>horizontal</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>2</num_buttons>
+    <buttons names="Fire,Button 2,-,-,Coin,Start 1P,Start 2P,Pause,-,-,-" default="A,B,Select,Start,R,L"/>
+
+    <switches default="FF,FD">
+        <dip name="Lives" bits="0,1" ids="2,3,4,5" values="2,3,1,0"/>
+        <dip name="Difficulty" bits="2" ids="Normal,Hard" values="1,0"/>
+        <dip name="Decrease of Energy" bits="3" ids="Slow,Fast" values="1,0"/>
+        <dip name="Coin A" bits="4,5" ids="5C/1C,3C/1C,2C/1C,1C/1C"/>
+        <dip name="Coin B" bits="6,7" ids="1C/2C,1C/3C,1C/5C,1C/6C" values="3,2,1,0"/>
+        <dip name="Flip Screen" bits="8" ids="Off,On" values="1,0"/>
+        <dip name="Cabinet" bits="9" ids="Upright,Cocktail"/>
+        <dip name="Coin Mode" bits="10" ids="Mode 1,Mode 2" values="1,0"/>
+        <dip name="Demo Sounds" bits="11" ids="Off,On"/>
+        <dip name="Allow Continue" bits="12" ids="No,Yes"/>
+        <dip name="Stop Mode (Cheat)" bits="13" ids="Off,On" values="1,0"/>
+        <dip name="Invulnerability (Cheat)" bits="14" ids="Off,On" values="1,0"/>
+        <dip name="Unknown" bits="15" ids="Off,On" values="1,0"/>
+    </switches>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            01 00 00 00 FF FF FF FF FD FF 80 80 80 00 01 80
+            13 14 16 11 00 00 00 00 04 03 02 01 00 06 00 05
+            0C 0B 0A 09 12 0E 00 0D 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+        </part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="vigilantd.zip|vigilant.zip">
+        <part crc="ba848713" name="vg_a-8h-d.ic55"/>
+        <part crc="10582b2d" name="vg_a-5j-d.ic37"/>
+        <part crc="3b12b1d8" name="vg_a-8l-d.ic57"/>
+        <part repeat="0x18000">00</part>
+        <part crc="9b85101d" name="vg_a-4d-d.ic26"/>
+        <part repeat="0x30000">00</part>
+        <part crc="ee7a6c2f" name="613.ic34" offset="0x0" length="0x10000"/>
+        <part crc="6422e8ba" name="614.ic35" offset="0x0" length="0x10000"/>
+        <part crc="fbe9552d" name="616.ic62" offset="0x0" length="0x10000"/>
+        <part crc="ae09d5c0" name="615.ic61" offset="0x0" length="0x10000"/>
+        <part crc="fbe9552d" name="616.ic62" offset="0x10000" length="0x10000"/>
+        <part crc="ae09d5c0" name="615.ic61" offset="0x10000" length="0x10000"/>
+        <part crc="afb77461" name="618.ic64" offset="0x0" length="0x10000"/>
+        <part crc="5065cd35" name="617.ic63" offset="0x0" length="0x10000"/>
+        <part crc="afb77461" name="618.ic64" offset="0x10000" length="0x10000"/>
+        <part crc="5065cd35" name="617.ic63" offset="0x10000" length="0x10000"/>
+        <part crc="9e2f8759" name="619.ic2"/>
+        <part crc="85057c81" name="612.ic4" offset="0x0" length="0x10000"/>
+    </rom>
+
+    <!-- Index 3: Hiscore -->
+    <rom index="3" md5="none">
+        <part>
+            00 DB A8 00 00 FF 00 02 00 02 00 01 11 11 00 00
+            00 00 E0 48 00 3F 00 48
+        </part>
+    </rom>
+    <!-- Index 4: NVRAM -->
+    <rom index="4"></rom>
+    <nvram index="4" size="63"></nvram>
+
+    <remark>Vigilante (Japan, Rev D) (Irem)</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>
